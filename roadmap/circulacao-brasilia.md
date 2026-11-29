@@ -2,67 +2,67 @@
 tags: [meta, docs, personal]
 ---
 
-# Circulação do Material em Brasília — TI em Estabelecimentos
+# Circulating the Material in Brasília — IT in Local Businesses
 
-Estratégia de distribuição do material geral da SUMÆNIMÁ para captar **vaga de TI presencial** (o "emprego bom") e, em paralelo, **clientes de suporte como MEI** (o lado produto/serviço). Material base:
+Distribution strategy for the general SUMÆNIMÁ material to land an **on-site IT position** (the "good job") and, in parallel, **support clients as an individual micro-entrepreneur (MEI)** (the product/service side). Base material:
 
-- CV coringa: [`pt-br/00-geral-ti-produto-br.md`](../pt-br/00-geral-ti-produto-br.md) · EN: [`../en-us/00-general-ti-product-en.md`](../en-us/00-general-ti-product-en.md)
-- Flyer de serviços: [`pt-br/00-servicos-flyer-br.md`](../pt-br/00-servicos-flyer-br.md) · EN: [`../en-us/00-services-flyer-en.md`](../en-us/00-services-flyer-en.md)
+- Wildcard CV: [`pt-br/00-geral-ti-produto-br.md`](../pt-br/00-geral-ti-produto-br.md) · EN: [`../en-us/00-general-ti-product-en.md`](../en-us/00-general-ti-product-en.md)
+- Services flyer: [`pt-br/00-servicos-flyer-br.md`](../pt-br/00-servicos-flyer-br.md) · EN: [`../en-us/00-services-flyer-en.md`](../en-us/00-services-flyer-en.md)
 
-> Itens marcados com ✅ foram verificados via pesquisa web (out/2026). Itens marcados com 📍 são sugestão local (conhecimento do ecossistema DF — validar antes de investir tempo).
-
----
-
-## 1. Vagas de TI presencial (o lado "emprego")
-
-Candidatar-se ativamente a vagas de suporte/TI em estabelecimentos — o perfil 00 é o currículo certo para isso.
-
-| Canal | Detalhe | Status |
-|---|---|---|
-| **SEDET / Agência Emprego DF** | Quadro de vagas e agências presenciais (Plano Piloto, entre outras). Cadastro presencial gratuito, tem vaga de TI/suporte no comércio. sedet.df.gov.br/quadro-de-vagas | ✅ |
-| **SINE / Portal Empregos DF** | Cadastro no SINE e app Sine Fácil; captador de vagas de empregadores locais. gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine | ✅ |
-| **Catho / Glassdoor / LinkedIn / Indeed** | Filtro "presencial Brasília + suporte técnico / TI / automação comercial". Existe vaga real recorrente no DF: suporte TI com foco em automação comercial para bares/restaurantes/estabelecimentos (sinal de mercado forte para o perfil 00). | ✅ |
-| **Portais de MSPs e empresas de TI do DF** | Empresas locais de TI terceirizada (ex.: Quatto Tecnologia e similares) contratam analista de suporte presencial. Candidatura direta no site + LinkedIn. | ✅ |
-| **Vagas.com / Sólides / Registros de emprego** | Cadastro nos bancos de currículos; Sólides concentra vaga de pequeno/médio comércio. | ✅ |
-
-**Dica de posicionamento:** nas candidaturas, usar o título "Suporte Técnico de TI / Help Desk" no topo do CV 00 — é o termo que os filtros dos recrutadores buscam; "Arquiteto de Produto" é o diferencial, não a porta de entrada.
-
-## 2. Praças físicas para o flyer (o lado "cliente MEI")
-
-| Local/Ação | Detalhe | Status |
-|---|---|---|
-| **CDL-BSB / SindiComércio-DF** | Associações comerciais de Brasília — perguntar se há canal de "prestadores homologados" ou mural de serviços para associados; eventos de associados são vitrine. | 📍 |
-| **Sebrae-DF** | Ciclos ALI Produtividade e Start Digital conectam pequenos empresários — networking com donos de loja qualificado. sebrascedf.org.br | ✅ |
-| **Lojas com PDV (ruas comerciais)** | Águas Claras, Taguatinga, Ceilândia, Quadra dos Modelos/SHIS — lojas de roupa, ótica, farmácia, restaurante que dependem de PDV/automação comercial e não têm TI interno. Deixar flyer + 2min de conversa com o dono. | 📍 |
-| **Lojas e assistências de informática** | Parceria de indicação: eles fazem hardware, o flyer cobre software/redes/backup — pedir para trocar flyer. | 📍 |
-| **Coworkings e galpões de comércio** | Murais de coworking (ex.: no Asa Sul/Águas Claras) e associações de comerciantes de shopping/strip center — perguntar administração. | 📍 |
-
-**Script de abordagem (30s):** "Sou técnico de TI aqui do DF, atendo loja pequena. Deixo meu contato? Faço diagnóstico gratuito do computador e da rede — se não precisar de nada, ficou de graça." Sem discurso de venda; o flyer faz o resto.
-
-## 3. Ecossistema de produto / inovação (o lado "híbrido")
-
-Onde o lado produto encontra gente que pode contratar ou indicar — presencial no DF, mas com contrato remoto.
-
-| Local/Ação | Detalhe | Status |
-|---|---|---|
-| **Start BSB / Start Digital (Sebrae-DF)** | Meetups do ecossistema de inovação do DF; startups locais precisam de gente que opere e construa. | ✅ |
-| **Meetups de tecnologia DF** | Encontros de comunidades locais (dev, dados, IA) — Meetup.com e Instagram; presença física vale mais que post. | 📍 |
-| **LinkedIn — grupos e vagas DF** | Grupos "Vagas em Brasília", "TI Brasília DF"; postar o flyer digital (versão EN útil para embaixadas/ONGs internacionais, que pagam melhor). | 📍 |
-
-## 4. Canal próprio (atrativo passivo)
-
-| Ação | Detalhe | Status |
-|---|---|---|
-| **Google Meu Negócio** | Cadastrar "SUMÆNIMÁ — Suporte de TI" com endereço do Lago Norte; aparece na busca "suporte de TI perto de mim". Precisa de CNPJ (tem) e é grátis. | ✅ |
-| **WhatsApp Business** | Catalogo com os 5 serviços do flyer + mensagem automática com tabela de preços; link wa.me no flyer. | ✅ |
-| **Instagram da SUMÆNIMÁ** | Reels de "antes/depois" de máquina lenta (sem mostrar cliente) — prova social local. | 📍 |
+> Items marked with ✅ were verified through web research (2026-10). Items marked with 📍 are local suggestions (knowledge of the Federal District ecosystem — validate before investing time).
 
 ---
 
-## Equilíbrio produto × TI presencial (tese pessoal)
+## 1. On-site IT positions (the "job" side)
 
-Vaga de produto presencial não existe no DF — produto é remoto. Vaga de TI em estabelecimento existe e é a porta de entrada para **renda previsível presencial**; o flyer MEI é o **escalador de renda** (mensalidade R$199–349 x N lojas) e mantém o músculo de produto vivo fora do horário de trabalho. Não são concorrentes: o emprego de TI paga as contas e abre as portas das lojas; o serviço de produto paga o crescimento.
+Actively apply for support/IT positions in local businesses — profile 00 is the right résumé for that.
+
+| Channel | Detail | Status |
+|---|---|---|
+| **SEDET / Agência Emprego DF** | Job board and walk-in agencies (Plano Piloto, among others). Free in-person registration, with IT/support openings in retail. sedet.df.gov.br/quadro-de-vagas | ✅ |
+| **SINE / Portal Empregos DF** | Registration in SINE and the Sine Fácil app; collects openings from local employers. gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine | ✅ |
+| **Catho / Glassdoor / LinkedIn / Indeed** | Filter "presencial Brasília + suporte técnico / TI / automação comercial". There is a real recurring opening in the Federal District: IT support focused on commercial automation for bars/restaurants/shops (a strong market signal for profile 00). | ✅ |
+| **Websites of MSPs and IT companies in the Federal District** | Local outsourced IT companies (e.g. Quatto Tecnologia and similar) hire on-site support analysts. Direct application on the website + LinkedIn. | ✅ |
+| **Vagas.com / Sólides / job registries** | Registration in résumé databases; Sólides concentrates openings from small/medium retail. | ✅ |
+
+**Positioning tip:** in applications, use the title "Suporte Técnico de TI / Help Desk" at the top of CV 00 — it is the term recruiters' filters search for; "Arquiteto de Produto" is the differentiator, not the entry door.
+
+## 2. Physical venues for the flyer (the "MEI client" side)
+
+| Place/Action | Detail | Status |
+|---|---|---|
+| **CDL-BSB / SindiComércio-DF** | Brasília trade associations — ask whether there is a channel for "approved providers" or a services board for members; member events are a showcase. | 📍 |
+| **Sebrae-DF** | The ALI Productivity and Start Digital cycles connect small business owners — networking with qualified shop owners. sebrascedf.org.br | ✅ |
+| **Shops with a point of sale (commercial streets)** | Águas Claras, Taguatinga, Ceilândia, Quadra dos Modelos/SHIS — clothing shops, opticians, pharmacies, restaurants that depend on point of sale/commercial automation and have no in-house IT. Leave the flyer + 2 min of conversation with the owner. | 📍 |
+| **Computer shops and repair services** | Referral partnership: they do hardware, the flyer covers software/networks/backup — ask to swap flyers. | 📍 |
+| **Coworking spaces and retail warehouses** | Coworking boards (e.g. in Asa Sul/Águas Claras) and merchant associations of malls/strip centres — ask the management. | 📍 |
+
+**Approach script (30s):** "Sou técnico de TI aqui do DF, atendo loja pequena. Deixo meu contato? Faço diagnóstico gratuito do computador e da rede — se não precisar de nada, ficou de graça." No sales speech; the flyer does the rest.
+
+## 3. Product / innovation ecosystem (the "hybrid" side)
+
+Where the product side meets people who can hire or refer — in person in the Federal District, but with remote contracts.
+
+| Place/Action | Detail | Status |
+|---|---|---|
+| **Start BSB / Start Digital (Sebrae-DF)** | Meetups of the Federal District innovation ecosystem; local startups need people who operate and build. | ✅ |
+| **Federal District tech meetups** | Local community gatherings (dev, data, AI) — Meetup.com and Instagram; showing up in person is worth more than a post. | 📍 |
+| **LinkedIn — Federal District groups and openings** | Groups "Vagas em Brasília", "TI Brasília DF"; post the digital flyer (the EN version is useful for embassies/international NGOs, which pay better). | 📍 |
+
+## 4. Own channel (passive attraction)
+
+| Action | Detail | Status |
+|---|---|---|
+| **Google Business Profile** | Register "SUMÆNIMÁ — Suporte de TI" with the Lago Norte address; it appears in the search "suporte de TI perto de mim". Requires a company registration number (available) and is free. | ✅ |
+| **WhatsApp Business** | Catalogue with the 5 services of the flyer + automatic message with the price list; wa.me link on the flyer. | ✅ |
+| **SUMÆNIMÁ Instagram** | "Before/after" reels of a slow machine (without showing the client) — local social proof. | 📍 |
 
 ---
 
-*Nota de trabalho — atualizar conforme resultados (qual canal trouxe chamada). Ver também: [`plano-estudos-pm.md`](plano-estudos-pm.md).*
+## Balancing product × on-site IT (personal thesis)
+
+There are no on-site product positions in the Federal District — product is remote. On-site IT positions in local businesses exist and are the entry door to **predictable on-site income**; the MEI flyer is the **income scaler** (monthly fee R$199–349 x N shops) and keeps the product muscle alive outside working hours. They are not competitors: the IT job pays the bills and opens the shop doors; the product service pays for growth.
+
+---
+
+*Working note — update according to results (which channel brought a call). See also: [`plano-estudos-pm.md`](plano-estudos-pm.md).*

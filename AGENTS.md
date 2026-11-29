@@ -2,34 +2,34 @@
 tags: [meta, agents, governance]
 ---
 
-# AGENTS.md — Regras de Governança para Agentes de IA
+# AGENTS.md — Governance Rules for AI Agents
 
-Este repositório contém **currículos bilíngues em PT e EN** (tech/produto/dados, arquitetura de produto, produto & suporte técnico, dados & negócios, dados & analytics, comunicação & relações públicas, socioambiental-tech e socioambiental institucional), um **README narrativo**, e a validação integrada ao **StenioSentinel**.
+This repository contains **bilingual resumes in PT and EN** (tech/product/data, product architecture, product & technical support, data & business, data & analytics, communication & public relations, socio-environmental tech and socio-environmental institutional), a **narrative README**, and validation integrated with **StenioSentinel**.
 
-Ao modificar qualquer arquivo deste repositório, siga estas regras obrigatoriamente:
+When modifying any file in this repository, follow these rules without exception:
 
-## 🔄 Consistência entre Arquivos
+## 🔄 Consistency Between Files
 
-1. **Revise o README.md** — toda experiência nova, evento ou conquista adicionada em qualquer CV deve estar refletida na seção "Narrativa" do README (PT e EN). Se não estiver, o README está desatualizado.
+1. **Review README.md** — every new experience, event or achievement added to any CV must be reflected in the README section "Narrativa" (PT and EN). If it is not, the README is out of date.
 
-2. **Revise TODAS as versões pertinentes** — uma mudança no `02-socioambiental` pode ser relevante para `01-tech`. Exemplo: adicionar uma relatoria do CNPCT no 02-socioambiental significa que o 01-tech também deve mencionar se for relevante ao perfil.
+2. **Review ALL relevant versions** — a change in `02-socioambiental` may be relevant to `01-tech`. Example: adding a CNPCT event report to 02-socioambiental means 01-tech must mention it too if it is relevant to that profile.
 
-3. **Mantenha PT e EN sincronizados** — se adicionou conteúdo em português, crie a versão em inglês no arquivo correspondente em `en-us/`. Revise a tradução: termos técnicos e nomes de instituições brasileiras podem ser mantidos em português com explicação em inglês na primeira ocorrência.
+3. **Keep PT and EN in sync** — if you added content in Portuguese, create the English version in the corresponding file in `en-us/`. Review the translation: technical terms and names of Brazilian institutions may stay in Portuguese with an English explanation on first occurrence.
 
-4. **Sub-versões específicas** — o arquivo `02-socioambiental-nichado-br.md` (PT) e `02-socioenvironmental-niche-en.md` (EN) são sub-versões para contextos institucionais. Mudanças nos arquivos `02-socioambiental-tech-br.md` / `02-socioenvironmental-tech-en.md` que sejam relevantes para este perfil (relatorias governamentais, articulação com órgãos públicos, experiências com comunidades tradicionais) devem ser replicadas na sub-versão correspondente.
+4. **Specific sub-versions** — the files `02-socioambiental-nichado-br.md` (PT) and `02-socioenvironmental-niche-en.md` (EN) are sub-versions for institutional contexts. Changes in `02-socioambiental-tech-br.md` / `02-socioenvironmental-tech-en.md` that are relevant to this profile (government event reports, liaison with public bodies, experience with traditional communities) must be replicated in the corresponding sub-version.
 
-5. **Narrativa do README** — a seção "O Fio da Meada" / "The Thread" conta a trajetória do autor em formato de história. Novas experiências não precisam de um parágrafo inteiro, mas devem ser mencionadas se representarem um marco na carreira.
+5. **README narrative** — the section "O Fio da Meada" / "The Thread" tells the author's path as a story. New experiences do not need a whole paragraph, but must be mentioned if they are a career milestone.
 
-## ✅ Verificação Obrigatória
+## ✅ Mandatory Verification
 
-6. **Rode `./scripts/stenio_check` antes de todo commit** — a verificação cobre estrutura, links, tags e integridade. A validação é feita pelo **StenioSentinel** unificado (`stenio --scope vault`). Nunca commite sem rodar.
+6. **Run `./scripts/stenio_check` before every commit** — the check covers structure, links, tags and integrity. Validation is done by the unified **StenioSentinel** (`stenio --scope vault`). Never commit without running it.
 
-7. **Governança Integrada via StenioSentinel** — O sistema em Rust está integrado via `stenio` (instalado no PATH). Use `./scripts/stenio_check` ou chame `stenio` diretamente. Regras gerais seguem as convenções de governança universal do ecossistema.
+7. **Integrated governance through StenioSentinel** — the Rust system is available as `stenio` (installed on PATH). Use `./scripts/stenio_check` or call `stenio` directly. General rules follow the universal governance conventions of the ecosystem.
 
-8. **README como fonte da verdade narrativa** — a seção "Narrativa" é o único lugar onde a história é contada de forma contínua. Os CVs são versões recortadas para públicos específicos. Se uma informação nova for adicionada a um CV, verifique se ela merece um lugar na narrativa do README.
+8. **README as the narrative source of truth** — the section "Narrativa" is the only place where the story is told continuously. The CVs are cuts for specific audiences. If new information is added to a CV, check whether it deserves a place in the README narrative.
 
-## 🤖 CI e Deploy Key
+## 🤖 CI and Deploy Key
 
-9. **O CI roda o mesmo kernel unificado** — o workflow `.github/workflows/ci.yml` faz checkout do SUMAENIMA-HUB (repositório privado do StênioKernel) via SSH deploy key e executa `steniocheck --tag resume --scope static --format github`. Agentes **nunca** devem modificar, remover ou contornar as verificações do CI.
+9. **CI runs the same unified kernel** — the workflow `.github/workflows/ci.yml` checks out SUMAENIMA-HUB (the private StênioKernel repository) through an SSH deploy key and runs `steniocheck --tag resume --scope static --format github`. Agents must **never** modify, remove or work around the CI checks.
 
-10. **O segredo `STENIOCHECK_SSH_KEY` é intocável** — a chave SSH privada está armazenada como secret do GitHub Actions e é usada exclusivamente pelo `actions/checkout` para acessar o SUMAENIMA-HUB. Agentes **não** devem ler, alterar, remover ou expor este segredo de nenhuma forma. A chave pública correspondente está registrada como deploy key read-only no SUMAENIMA-HUB.
+10. **The secret `STENIOCHECK_SSH_KEY` is untouchable** — the private SSH key is stored as a GitHub Actions secret and is used only by `actions/checkout` to access SUMAENIMA-HUB. Agents must **not** read, change, remove or expose this secret in any way. The matching public key is registered as a read-only deploy key on SUMAENIMA-HUB.
